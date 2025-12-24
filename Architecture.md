@@ -1,3 +1,5 @@
+# Architecture
+
 Technical documentation of PoCX Wallet's internal architecture.
 
 ## Overview
